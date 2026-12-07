@@ -3,24 +3,23 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Tu Blanquita Curvy — Colección Privada</title>
+  <title>Tu Blanquita Curvy — Packs Privados</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;1,6..96,400;1,6..96,500&family=JetBrains+Mono:wght@400;500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Baskervville:ital@0;1&family=Hanken+Grotesk:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
   <style>
     :root {
       --bg: #050506;
-      --bg-elevated: #0b0b0e;
-      --card: #101014;
-      --rose: #e68aa8;
-      --rose-light: #f7bfd1;
-      --rose-deep: #8f3453;
-      --rose-border: rgba(230, 138, 168, 0.28);
-      --rose-glow: rgba(230, 138, 168, 0.14);
-      --white: #f7f4f5;
-      --muted: #988e92;
+      --bg-surface: #0b0a0d;
+      --card: #100f13;
+      --rose: #e587a6;
+      --rose-soft: #f6bfd2;
+      --rose-deep: #7a2643;
+      --rose-border: rgba(229, 135, 166, 0.28);
+      --rose-glow: rgba(229, 135, 166, 0.13);
+      --ink: #f6f2f4;
+      --muted: #9a9094;
       --line: rgba(255, 255, 255, 0.08);
-      --radius: 2px;
       --ease: cubic-bezier(0.22, 1, 0.36, 1);
     }
 
@@ -38,39 +37,40 @@
 
     body {
       background-color: var(--bg);
-      color: var(--white);
-      font-family: 'Jost', sans-serif;
+      color: var(--ink);
+      font-family: 'Hanken Grotesk', sans-serif;
       font-weight: 300;
-      line-height: 1.6;
+      line-height: 1.62;
       overflow-x: hidden;
-      padding-bottom: 124px;
+      padding-bottom: 126px;
       -webkit-font-smoothing: antialiased;
     }
 
-    h1, h2, h3, .editorial {
-      font-family: 'Bodoni Moda', serif;
+    h1, h2, h3, .serif {
+      font-family: 'Baskervville', serif;
       font-weight: 400;
       letter-spacing: -0.01em;
     }
 
+    /* Fondo oscuro con destellos rosados discretos */
     .ambient {
       position: fixed;
       inset: 0;
       pointer-events: none;
       z-index: -1;
       background:
-        radial-gradient(circle at 12% 8%, rgba(143, 52, 83, 0.22) 0%, transparent 42%),
-        radial-gradient(circle at 88% 28%, rgba(230, 138, 168, 0.08) 0%, transparent 38%),
-        radial-gradient(circle at 50% 95%, rgba(143, 52, 83, 0.16) 0%, transparent 48%);
+        radial-gradient(circle at 12% 10%, rgba(122, 38, 67, 0.24) 0%, transparent 44%),
+        radial-gradient(circle at 88% 26%, rgba(229, 135, 166, 0.09) 0%, transparent 38%),
+        radial-gradient(circle at 50% 96%, rgba(122, 38, 67, 0.18) 0%, transparent 48%);
     }
 
-    /* Verificador de edad +18 */
+    /* Verificador +18 */
     .age-gate {
       position: fixed;
       inset: 0;
       background: rgba(4, 4, 5, 0.96);
-      backdrop-filter: blur(20px);
-      -webkit-backdrop-filter: blur(20px);
+      backdrop-filter: blur(22px);
+      -webkit-backdrop-filter: blur(22px);
       z-index: 9999;
       display: flex;
       align-items: center;
@@ -88,9 +88,9 @@
     .age-box {
       width: 100%;
       max-width: 420px;
-      background: linear-gradient(180deg, #121014 0%, #09090b 100%);
+      background: linear-gradient(180deg, #131015 0%, #09080b 100%);
       border: 1px solid var(--rose-border);
-      padding: clamp(32px, 6vw, 48px) clamp(22px, 5vw, 34px);
+      padding: clamp(32px, 6vw, 46px) clamp(22px, 5vw, 34px);
       text-align: center;
     }
 
@@ -99,15 +99,15 @@
       font-size: 10px;
       letter-spacing: 0.28em;
       text-transform: uppercase;
-      color: var(--rose-light);
+      color: var(--rose-soft);
       border: 1px solid var(--rose-border);
       padding: 6px 14px;
       margin-bottom: 20px;
     }
 
     .age-box h2 {
-      font-size: clamp(30px, 7vw, 40px);
-      line-height: 1.08;
+      font-size: clamp(30px, 7vw, 38px);
+      line-height: 1.1;
       margin-bottom: 14px;
     }
 
@@ -122,7 +122,7 @@
       position: sticky;
       top: 0;
       z-index: 50;
-      background: rgba(5, 5, 6, 0.84);
+      background: rgba(5, 5, 6, 0.85);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--line);
@@ -139,11 +139,10 @@
     }
 
     .brand {
-      font-family: 'Bodoni Moda', serif;
-      font-size: clamp(18px, 4vw, 23px);
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      color: var(--white);
+      font-family: 'Baskervville', serif;
+      font-size: clamp(19px, 4vw, 24px);
+      letter-spacing: 0.04em;
+      color: var(--ink);
       text-decoration: none;
       white-space: nowrap;
     }
@@ -151,15 +150,13 @@
     .brand span {
       color: var(--rose);
       font-style: italic;
-      text-transform: none;
-      letter-spacing: 0.01em;
     }
 
     .nav-pill {
       font-size: 10px;
       letter-spacing: 0.22em;
       text-transform: uppercase;
-      color: var(--rose-light);
+      color: var(--rose-soft);
       border: 1px solid var(--rose-border);
       padding: 6px 12px;
       white-space: nowrap;
@@ -175,10 +172,10 @@
 
     /* Hero */
     .hero {
-      padding: clamp(38px, 7vw, 84px) 0 clamp(36px, 6vw, 68px);
+      padding: clamp(36px, 7vw, 82px) 0 clamp(44px, 7vw, 76px);
       display: grid;
-      grid-template-columns: 1.08fr 0.92fr;
-      gap: clamp(28px, 5vw, 60px);
+      grid-template-columns: 1.06fr 0.94fr;
+      gap: clamp(28px, 5vw, 62px);
       align-items: center;
     }
 
@@ -187,7 +184,7 @@
       letter-spacing: 0.26em;
       text-transform: uppercase;
       color: var(--rose);
-      margin-bottom: 16px;
+      margin-bottom: 18px;
       display: flex;
       align-items: center;
       gap: 12px;
@@ -202,25 +199,25 @@
     }
 
     .hero h1 {
-      font-size: clamp(38px, 6.2vw, 70px);
-      line-height: 1.03;
+      font-size: clamp(38px, 6vw, 68px);
+      line-height: 1.04;
       margin-bottom: 22px;
     }
 
     .hero h1 em {
-      color: var(--rose-light);
+      color: var(--rose-soft);
       font-style: italic;
     }
 
     .hero-copy {
-      font-size: clamp(14.5px, 1.8vw, 16px);
-      color: #cfc6ca;
-      max-width: 530px;
+      font-size: clamp(15px, 1.8vw, 16.5px);
+      color: #d2c8cc;
+      max-width: 520px;
       margin-bottom: 26px;
     }
 
     .hero-copy strong {
-      color: var(--white);
+      color: var(--ink);
       font-weight: 500;
     }
 
@@ -235,7 +232,7 @@
       font-size: 11px;
       letter-spacing: 0.14em;
       text-transform: uppercase;
-      color: var(--white);
+      color: var(--ink);
       background: rgba(255, 255, 255, 0.03);
       border: 1px solid var(--line);
       padding: 7px 13px;
@@ -247,65 +244,42 @@
       align-items: center;
       justify-content: center;
       min-height: 50px;
-      background: linear-gradient(135deg, var(--rose-light) 0%, var(--rose) 100%);
+      background: linear-gradient(135deg, var(--rose-soft) 0%, var(--rose) 100%);
       color: #090708;
-      font-family: 'Jost', sans-serif;
+      font-family: 'Hanken Grotesk', sans-serif;
       font-size: 12px;
       font-weight: 600;
       letter-spacing: 0.18em;
       text-transform: uppercase;
       text-decoration: none;
-      padding: 14px 28px;
+      padding: 14px 30px;
       border: none;
-      border-radius: var(--radius);
+      border-radius: 2px;
       cursor: pointer;
       transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease), opacity 0.25s ease;
     }
 
     .btn-primary:hover:not(:disabled) {
       transform: translateY(-2px);
-      box-shadow: 0 12px 30px rgba(230, 138, 168, 0.28);
+      box-shadow: 0 12px 32px rgba(229, 135, 166, 0.3);
     }
 
-    .btn-outline {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 50px;
-      background: transparent;
-      color: var(--rose-light);
-      font-family: 'Jost', sans-serif;
-      font-size: 12px;
-      font-weight: 500;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      text-decoration: none;
-      padding: 14px 24px;
-      border: 1px solid var(--rose-border);
-      border-radius: var(--radius);
-      cursor: pointer;
-      transition: background 0.3s var(--ease), border-color 0.3s var(--ease);
+    .hero-note {
+      margin-top: 14px;
+      font-size: 12.5px;
+      color: var(--muted);
     }
 
-    .btn-outline:hover {
-      background: var(--rose-glow);
-      border-color: var(--rose);
+    .hero-note span {
+      color: var(--rose-soft);
     }
 
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-
-    /* Marco Editorial Faceless */
+    /* Portada Visual */
     .editorial-frame {
       position: relative;
       width: 100%;
       aspect-ratio: 4 / 5;
-      background:
-        radial-gradient(circle at 50% 30%, rgba(230, 138, 168, 0.16), transparent 56%),
-        linear-gradient(160deg, #191216 0%, #0b0b0e 58%, #1e0f16 100%);
+      background: linear-gradient(160deg, #1b1216 0%, #0b0a0d 60%, #1d0e15 100%);
       border: 1px solid var(--rose-border);
       overflow: hidden;
       display: flex;
@@ -320,16 +294,22 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
-      filter: brightness(0.84) contrast(1.06);
+      object-position: center 25%;
+      filter: brightness(0.8) contrast(1.06) saturate(0.92);
+      transition: transform 0.8s var(--ease);
+    }
+
+    .editorial-frame:hover img {
+      transform: scale(1.03);
     }
 
     .editorial-overlay {
       position: absolute;
       inset: 0;
-      background: linear-gradient(180deg, rgba(5,5,6,0.12) 0%, rgba(5,5,6,0.35) 55%, rgba(5,5,6,0.92) 100%);
+      background: linear-gradient(180deg, rgba(5,5,6,0.12) 0%, rgba(5,5,6,0.28) 50%, rgba(5,5,6,0.92) 100%);
     }
 
-    .faceless-badge {
+    .frame-badge {
       position: absolute;
       top: 18px;
       right: 18px;
@@ -337,7 +317,7 @@
       font-size: 10px;
       letter-spacing: 0.2em;
       text-transform: uppercase;
-      color: var(--rose-light);
+      color: var(--rose-soft);
       background: rgba(5, 5, 6, 0.72);
       backdrop-filter: blur(8px);
       border: 1px solid var(--rose-border);
@@ -350,11 +330,11 @@
     }
 
     .frame-caption p {
-      font-family: 'Bodoni Moda', serif;
+      font-family: 'Baskervville', serif;
       font-style: italic;
-      font-size: clamp(20px, 3vw, 25px);
+      font-size: clamp(20px, 3vw, 26px);
       line-height: 1.25;
-      color: var(--white);
+      color: var(--ink);
       margin-bottom: 8px;
     }
 
@@ -365,79 +345,11 @@
       color: var(--rose);
     }
 
-    /* Escala de Descuentos */
-    .pricing-strip {
-      margin: 16px 0 clamp(44px, 7vw, 72px);
-      background: var(--bg-elevated);
-      border: 1px solid var(--line);
-      padding: clamp(20px, 4vw, 30px);
-    }
-
-    .strip-head {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: flex-end;
-      gap: 16px;
-      margin-bottom: 22px;
-    }
-
-    .strip-head h2 {
-      font-size: clamp(26px, 4vw, 36px);
-      line-height: 1.1;
-    }
-
-    .strip-head p {
-      font-size: 13.5px;
-      color: var(--muted);
-      margin-top: 4px;
-    }
-
-    .tiers-grid {
-      display: grid;
-      grid-template-columns: repeat(6, 1fr);
-      gap: 10px;
-    }
-
-    .tier-pill {
-      background: rgba(255, 255, 255, 0.02);
-      border: 1px solid var(--line);
-      padding: 15px 10px;
-      text-align: center;
-      transition: transform 0.25s var(--ease), border-color 0.25s ease, background 0.25s ease;
-    }
-
-    .tier-pill.active {
-      border-color: var(--rose);
-      background: var(--rose-glow);
-      transform: translateY(-2px);
-    }
-
-    .tier-pill.best {
-      border-color: var(--rose-border);
-    }
-
-    .tier-qty {
-      font-size: 10.5px;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: var(--muted);
-      margin-bottom: 6px;
-    }
-
-    .tier-price {
-      font-family: 'Bodoni Moda', serif;
-      font-size: clamp(24px, 3vw, 30px);
-      color: var(--white);
-      line-height: 1;
-      margin-bottom: 6px;
-    }
-
-    .tier-save {
-      font-size: 10px;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--rose-light);
+    /* Separador editorial */
+    .divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--rose-border), transparent);
+      margin-bottom: clamp(40px, 6vw, 64px);
     }
 
     /* Sección Packs */
@@ -447,24 +359,24 @@
       justify-content: space-between;
       align-items: flex-end;
       gap: 16px;
-      margin-bottom: 30px;
+      margin-bottom: 32px;
     }
 
     .section-head h2 {
       font-size: clamp(32px, 5vw, 48px);
-      line-height: 1.05;
+      line-height: 1.06;
     }
 
     .section-head p {
       color: var(--muted);
       font-size: 14px;
-      max-width: 420px;
+      max-width: 440px;
     }
 
     .packs-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: clamp(16px, 2.5vw, 24px);
+      gap: clamp(16px, 2.4vw, 24px);
     }
 
     .pack-card {
@@ -485,13 +397,13 @@
 
     .pack-card.selected {
       border-color: var(--rose);
-      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.6), 0 0 0 1px var(--rose);
+      box-shadow: 0 18px 42px rgba(0, 0, 0, 0.65), 0 0 0 1px var(--rose);
     }
 
     .pack-media {
       position: relative;
       aspect-ratio: 4 / 3;
-      background: linear-gradient(150deg, #1b1216 0%, #0c0c0f 100%);
+      background: linear-gradient(150deg, #1b1216 0%, #0b0a0d 100%);
       overflow: hidden;
       border-bottom: 1px solid var(--line);
     }
@@ -500,42 +412,22 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
-      filter: brightness(0.8) contrast(1.06);
-      transition: transform 0.55s var(--ease);
+      object-position: center 22%;
+      filter: brightness(0.76) contrast(1.06) saturate(0.9);
+      transition: transform 0.6s var(--ease), filter 0.4s ease;
     }
 
     .pack-card:hover .pack-media img {
       transform: scale(1.05);
+      filter: brightness(0.86) contrast(1.08) saturate(0.98);
     }
 
-    .media-placeholder {
+    .pack-media::after {
+      content: "";
       position: absolute;
       inset: 0;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      background:
-        radial-gradient(circle at 50% 42%, rgba(230, 138, 168, 0.14), transparent 64%),
-        linear-gradient(160deg, #181115 0%, #0b0b0e 100%);
-      padding: 18px;
-      text-align: center;
-    }
-
-    .media-number {
-      font-family: 'Bodoni Moda', serif;
-      font-size: 52px;
-      line-height: 1;
-      color: rgba(230, 138, 168, 0.28);
-      font-style: italic;
-    }
-
-    .media-hint {
-      font-size: 10px;
-      letter-spacing: 0.22em;
-      text-transform: uppercase;
-      color: var(--muted);
-      margin-top: 6px;
+      background: linear-gradient(180deg, rgba(5,5,6,0.22) 0%, transparent 45%, rgba(5,5,6,0.68) 100%);
+      pointer-events: none;
     }
 
     .pack-top-badges {
@@ -553,19 +445,19 @@
       font-size: 10px;
       letter-spacing: 0.2em;
       text-transform: uppercase;
-      background: rgba(5, 5, 6, 0.74);
+      background: rgba(5, 5, 6, 0.76);
       backdrop-filter: blur(6px);
       padding: 5px 10px;
       border: 1px solid var(--rose-border);
-      color: var(--rose-light);
+      color: var(--rose-soft);
     }
 
     .select-indicator {
       width: 28px;
       height: 28px;
       border-radius: 50%;
-      border: 1px solid rgba(255, 255, 255, 0.35);
-      background: rgba(5, 5, 6, 0.7);
+      border: 1px solid rgba(255, 255, 255, 0.4);
+      background: rgba(5, 5, 6, 0.72);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -589,10 +481,10 @@
     }
 
     .pack-title {
-      font-size: clamp(22px, 2.5vw, 26px);
-      line-height: 1.15;
+      font-size: clamp(22px, 2.4vw, 25px);
+      line-height: 1.18;
       margin-bottom: 10px;
-      color: var(--white);
+      color: var(--ink);
     }
 
     .pack-desc {
@@ -609,7 +501,7 @@
       font-size: 11px;
       letter-spacing: 0.12em;
       text-transform: uppercase;
-      color: var(--rose-light);
+      color: var(--rose-soft);
       padding: 12px 0;
       border-top: 1px solid var(--line);
       border-bottom: 1px solid var(--line);
@@ -624,14 +516,14 @@
     }
 
     .pack-price {
-      font-family: 'Bodoni Moda', serif;
+      font-family: 'Baskervville', serif;
       font-size: 28px;
-      color: var(--white);
+      color: var(--ink);
       line-height: 1;
     }
 
     .pack-price small {
-      font-family: 'Jost', sans-serif;
+      font-family: 'Hanken Grotesk', sans-serif;
       font-size: 10px;
       color: var(--muted);
       letter-spacing: 0.12em;
@@ -647,12 +539,12 @@
     }
 
     .pack-card.selected .pack-btn-label {
-      color: var(--white);
+      color: var(--ink);
     }
 
     /* Confianza */
     .trust-grid {
-      margin-top: clamp(48px, 7vw, 76px);
+      margin-top: clamp(48px, 7vw, 78px);
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 24px;
@@ -661,8 +553,8 @@
     }
 
     .trust-item h3 {
-      font-size: 24px;
-      color: var(--rose-light);
+      font-size: 23px;
+      color: var(--rose-soft);
       margin-bottom: 8px;
     }
 
@@ -671,19 +563,19 @@
       color: var(--muted);
     }
 
-    /* Barra Flotante */
+    /* Barra Flotante Dinámica */
     .checkout-bar {
       position: fixed;
       bottom: 0;
       left: 0;
       right: 0;
       z-index: 80;
-      background: rgba(9, 9, 12, 0.94);
+      background: rgba(9, 8, 12, 0.95);
       backdrop-filter: blur(18px);
       -webkit-backdrop-filter: blur(18px);
       border-top: 1px solid var(--rose-border);
       padding: 14px clamp(16px, 4vw, 28px) calc(14px + env(safe-area-inset-bottom));
-      box-shadow: 0 -16px 40px rgba(0, 0, 0, 0.72);
+      box-shadow: 0 -16px 40px rgba(0, 0, 0, 0.76);
     }
 
     .checkout-inner {
@@ -698,13 +590,13 @@
     .checkout-info {
       display: flex;
       flex-direction: column;
-      gap: 2px;
+      gap: 3px;
       min-width: 0;
     }
 
     .checkout-status {
-      font-size: 12px;
-      color: var(--rose-light);
+      font-size: 12.5px;
+      color: var(--rose-soft);
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
@@ -718,10 +610,10 @@
     }
 
     .checkout-price {
-      font-family: 'Bodoni Moda', serif;
+      font-family: 'Baskervville', serif;
       font-size: clamp(28px, 5vw, 34px);
       line-height: 1;
-      color: var(--white);
+      color: var(--ink);
     }
 
     .checkout-regular {
@@ -735,7 +627,7 @@
       letter-spacing: 0.14em;
       text-transform: uppercase;
       background: var(--rose-glow);
-      color: var(--rose-light);
+      color: var(--rose-soft);
       padding: 3px 9px;
       border: 1px solid var(--rose-border);
     }
@@ -769,7 +661,7 @@
       border: 1px solid var(--rose-border);
       padding: clamp(22px, 4.5vw, 32px);
       position: relative;
-      max-height: 92vh;
+      max-height: 92dvh;
       overflow-y: auto;
       box-shadow: 0 24px 70px rgba(0, 0, 0, 0.85);
     }
@@ -788,7 +680,7 @@
     }
 
     .modal-close:hover {
-      color: var(--white);
+      color: var(--ink);
     }
 
     .modal-eyebrow {
@@ -835,19 +727,19 @@
     }
 
     .order-top strong {
-      font-family: 'Bodoni Moda', serif;
+      font-family: 'Baskervville', serif;
       font-size: 30px;
-      color: var(--rose-light);
+      color: var(--rose-soft);
       line-height: 1;
     }
 
     .order-packs-list {
       font-size: 12.5px;
       color: #d6cdd1;
-      line-height: 1.5;
+      line-height: 1.55;
     }
 
-    /* Selector de Criptomoneda */
+    /* Selector Cripto */
     .crypto-tabs {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -862,7 +754,7 @@
       padding: 11px 8px;
       cursor: pointer;
       text-align: center;
-      font-family: 'Jost', sans-serif;
+      font-family: 'Hanken Grotesk', sans-serif;
       transition: all 0.25s ease;
     }
 
@@ -871,7 +763,7 @@
       font-size: 13px;
       font-weight: 600;
       letter-spacing: 0.08em;
-      color: var(--white);
+      color: var(--ink);
     }
 
     .crypto-tab span {
@@ -885,12 +777,12 @@
     .crypto-tab.active {
       border-color: var(--rose);
       background: var(--rose-glow);
-      color: var(--rose-light);
+      color: var(--rose-soft);
     }
 
-    /* Panel de Wallet */
+    /* Panel Wallet */
     .wallet-panel {
-      background: #08080a;
+      background: #08070a;
       border: 1px solid var(--rose-border);
       padding: 18px;
       margin-bottom: 18px;
@@ -931,7 +823,7 @@
       font-size: 10px;
       letter-spacing: 0.16em;
       text-transform: uppercase;
-      color: var(--rose-light);
+      color: var(--rose-soft);
       background: var(--rose-glow);
       border: 1px solid var(--rose-border);
       padding: 4px 9px;
@@ -945,7 +837,7 @@
     }
 
     .wallet-instruction strong {
-      color: var(--white);
+      color: var(--ink);
       font-weight: 500;
     }
 
@@ -953,9 +845,9 @@
       background: #121116;
       border: 1px solid var(--line);
       padding: 12px;
-      font-family: 'JetBrains Mono', monospace;
+      font-family: 'IBM Plex Mono', monospace;
       font-size: 12px;
-      color: var(--white);
+      color: var(--ink);
       word-break: break-all;
       line-height: 1.45;
       margin-bottom: 10px;
@@ -965,10 +857,10 @@
     .copy-btn {
       width: 100%;
       min-height: 44px;
-      background: rgba(230, 138, 168, 0.12);
+      background: rgba(229, 135, 166, 0.12);
       border: 1px solid var(--rose-border);
-      color: var(--rose-light);
-      font-family: 'Jost', sans-serif;
+      color: var(--rose-soft);
+      font-family: 'Hanken Grotesk', sans-serif;
       font-size: 11.5px;
       font-weight: 500;
       letter-spacing: 0.18em;
@@ -983,9 +875,9 @@
     }
 
     .copy-btn.copied {
-      background: var(--rose-light);
+      background: var(--rose-soft);
       color: #090708;
-      border-color: var(--rose-light);
+      border-color: var(--rose-soft);
     }
 
     .network-warning {
@@ -996,11 +888,11 @@
     }
 
     .network-warning strong {
-      color: var(--rose-light);
+      color: var(--rose-soft);
       font-weight: 500;
     }
 
-    /* Paso 2: Confirmación de TxID */
+    /* Paso 2: Confirmación */
     .verify-section {
       border-top: 1px solid var(--line);
       padding-top: 16px;
@@ -1010,7 +902,7 @@
       font-size: 11px;
       letter-spacing: 0.18em;
       text-transform: uppercase;
-      color: var(--rose-light);
+      color: var(--rose-soft);
       margin-bottom: 10px;
     }
 
@@ -1025,8 +917,8 @@
       width: 100%;
       background: #131217;
       border: 1px solid var(--line);
-      color: var(--white);
-      font-family: 'Jost', sans-serif;
+      color: var(--ink);
+      font-family: 'Hanken Grotesk', sans-serif;
       font-size: 13.5px;
       padding: 12px 14px;
       outline: none;
@@ -1056,13 +948,10 @@
       .editorial-frame {
         max-width: 460px;
         margin: 0 auto;
-        aspect-ratio: 4 / 4.6;
+        aspect-ratio: 4 / 4.5;
       }
       .packs-grid {
         grid-template-columns: repeat(2, 1fr);
-      }
-      .tiers-grid {
-        grid-template-columns: repeat(3, 1fr);
       }
       .trust-grid {
         grid-template-columns: 1fr;
@@ -1071,23 +960,11 @@
     }
 
     @media (max-width: 640px) {
-      .hero-actions {
-        flex-direction: column;
-      }
-      .hero-actions .btn-primary,
-      .hero-actions .btn-outline,
-      .strip-head .btn-outline {
+      .hero .btn-primary {
         width: 100%;
       }
       .packs-grid {
         grid-template-columns: 1fr;
-      }
-      .tiers-grid {
-        grid-template-columns: repeat(3, 1fr);
-        gap: 8px;
-      }
-      .tier-pill {
-        padding: 12px 6px;
       }
       .checkout-inner {
         flex-direction: column;
@@ -1117,12 +994,12 @@
 <body>
   <div class="ambient"></div>
 
-  <!-- Age Gate +18 -->
+  <!-- Verificación de Edad +18 -->
   <div class="age-gate" id="ageGate">
     <div class="age-box">
       <div class="age-badge">Acceso Privado · +18</div>
       <h2>Tu Blanquita Curvy</h2>
-      <p>Contenido exclusivo para mayores de 18 años. Al entrar confirmas que cumples con la mayoría de edad legal en tu país.</p>
+      <p>Contenido exclusivo para mayores de 18 años. Al continuar confirmas que cumples con la mayoría de edad legal en tu país.</p>
       <button class="btn-primary" style="width: 100%;" onclick="enterSite()">Sí, soy mayor de 18 años</button>
     </div>
   </div>
@@ -1131,96 +1008,54 @@
   <header>
     <div class="nav-inner">
       <a href="#" class="brand">Tu Blanquita <span>Curvy</span></a>
-      <div class="nav-pill">Faceless · Crypto VIP</div>
+      <div class="nav-pill">Privado · +18</div>
     </div>
   </header>
 
   <main class="container">
-    <!-- Hero -->
+    <!-- Presentación -->
     <section class="hero">
       <div>
         <div class="eyebrow">Colección Privada Exclusiva</div>
-        <h1>Piel clara, <em>curvas reales</em> y el placer del misterio.</h1>
+        <h1>Piel blanca, <em>cuerpo real</em> y contenido sin filtros.</h1>
         <p class="hero-copy">
-          Hola, soy <strong>Tu Blanquita Curvy</strong>. Creé este espacio privado para compartir contigo mi lado más íntimo y sin filtros, manteniendo siempre mi identidad en secreto. Cada pack incluye <strong>fotos en alta definición y videos explícitos</strong> grabados para quienes disfrutan las curvas naturales y la discreción absoluta.
+          Hola, soy <strong>Tu Blanquita Curvy</strong>. Si te gustan las chicas blancas, rellenitas y con un cuerpo bien hot, estás en el lugar correcto. Aquí te comparto mis 6 packs privados con <strong>fotos en alta calidad y videos explícitos</strong> hechos especialmente para ti.
         </p>
         <div class="tags-row">
-          <span class="tag">100% Faceless</span>
           <span class="tag">Fotos HD + Videos</span>
+          <span class="tag">Cuerpo Real &amp; Hot</span>
           <span class="tag">Pago 100% Cripto</span>
-          <span class="tag">Anonimato Total</span>
+          <span class="tag">Entrega Privada</span>
         </div>
-        <div class="hero-actions">
-          <a href="#packs" class="btn-primary">Elegir mis Packs</a>
-          <button class="btn-outline" onclick="selectAllPacks()">Llevar los 6 por $90</button>
-        </div>
+        <a href="#packs" class="btn-primary">Ver los 6 Packs</a>
+        <p class="hero-note">Cada pack cuesta <span>$20</span> por separado — si marcas varios, el precio baja automáticamente.</p>
       </div>
 
       <div class="editorial-frame">
-        <!-- DESCOMENTA PARA AGREGAR TU FOTO TEASER FACELESS:
-        <img src="tu-foto-portada.jpg" alt="Tu Blanquita Curvy">
-        -->
+        <img
+          src="https://images.pexels.com/photos/8639191/pexels-photo-8639191.jpeg?auto=compress&cs=tinysrgb&w=1000"
+          alt="Tu Blanquita Curvy — Portada ilustrativa"
+          loading="eager"
+        >
         <div class="editorial-overlay"></div>
-        <div class="faceless-badge">Sin Rostro · Privado</div>
+        <div class="frame-badge">Contenido Exclusivo · +18</div>
         <div class="frame-caption">
-          <p>“No necesitas ver mi rostro para recordar cada una de mis curvas.”</p>
+          <p>“Piel clara, cuerpo rellenito y todo lo que no vas a ver en redes.”</p>
           <span>— Tu Blanquita Curvy</span>
         </div>
       </div>
     </section>
 
-    <!-- Escala de Descuentos -->
-    <section class="pricing-strip">
-      <div class="strip-head">
-        <div>
-          <h2>Arma tu colección y ahorra</h2>
-          <p>Desde $20 por pack. Mientras más packs sumas, menor es el precio de cada uno.</p>
-        </div>
-        <button class="btn-outline" onclick="selectAllPacks()">Colección Completa ($90)</button>
-      </div>
-
-      <div class="tiers-grid">
-        <div class="tier-pill" data-tier="1">
-          <div class="tier-qty">1 Pack</div>
-          <div class="tier-price">$20</div>
-          <div class="tier-save">Base</div>
-        </div>
-        <div class="tier-pill" data-tier="2">
-          <div class="tier-qty">2 Packs</div>
-          <div class="tier-price">$38</div>
-          <div class="tier-save">-$2</div>
-        </div>
-        <div class="tier-pill" data-tier="3">
-          <div class="tier-qty">3 Packs</div>
-          <div class="tier-price">$54</div>
-          <div class="tier-save">-$6</div>
-        </div>
-        <div class="tier-pill" data-tier="4">
-          <div class="tier-qty">4 Packs</div>
-          <div class="tier-price">$68</div>
-          <div class="tier-save">-$12</div>
-        </div>
-        <div class="tier-pill" data-tier="5">
-          <div class="tier-qty">5 Packs</div>
-          <div class="tier-price">$80</div>
-          <div class="tier-save">-$20</div>
-        </div>
-        <div class="tier-pill best" data-tier="6">
-          <div class="tier-qty">6 VIP</div>
-          <div class="tier-price">$90</div>
-          <div class="tier-save">Ahorras $30</div>
-        </div>
-      </div>
-    </section>
+    <div class="divider"></div>
 
     <!-- Catálogo de 6 Packs -->
     <section id="packs">
       <div class="section-head">
         <div>
-          <div class="eyebrow">Catálogo Disponible</div>
-          <h2>Selecciona tus packs</h2>
+          <div class="eyebrow">6 Packs Disponibles</div>
+          <h2>Elige los packs que quieres</h2>
         </div>
-        <p>Toca los packs que quieres desbloquear. Tu descuento se calcula automáticamente abajo.</p>
+        <p>Todos los packs contienen material diferente de mi cuerpo hot con fotos y videos. Toca los que quieras llevar y revisa tu total abajo.</p>
       </div>
 
       <div class="packs-grid" id="packsGrid"></div>
@@ -1233,17 +1068,17 @@
         <p>Pagos exclusivos en USDT (TRX), Bitcoin y BNB. Sin registros bancarios, sin cargos en tu tarjeta y 100% discreto.</p>
       </div>
       <div class="trust-item">
-        <h3>Calidad Sin Compresión</h3>
-        <p>Fotografías nítidas y videos fluidos en alta resolución, grabados con iluminación cuidada para resaltar cada detalle.</p>
+        <h3>Alta Resolución</h3>
+        <p>Galerías completas de fotos nítidas y videos fluidos en calidad original sin compresión.</p>
       </div>
       <div class="trust-item">
         <h3>Entrega Inmediata</h3>
-        <p>Apenas verificamos tu transacción en la blockchain, recibes tu enlace privado de acceso directo.</p>
+        <p>Apenas confirmamos tu transferencia en la blockchain, recibes tu acceso privado de inmediato.</p>
       </div>
     </section>
   </main>
 
-  <!-- Barra Flotante -->
+  <!-- Barra Flotante Dinámica -->
   <div class="checkout-bar">
     <div class="checkout-inner">
       <div class="checkout-info">
@@ -1256,7 +1091,7 @@
       </div>
       <div class="checkout-cta">
         <button class="btn-primary" id="openCheckoutBtn" onclick="openModal()" disabled style="opacity:0.4; cursor:not-allowed;">
-          Comprar con Cripto
+          Comprar Ahora
         </button>
       </div>
     </div>
@@ -1301,10 +1136,8 @@
             <img id="walletQR" src="" alt="Código QR de pago">
           </div>
           <div class="wallet-meta">
-            <div class="network-badge" id="walletNetworkBadge">Red: TRX (TRC20)</div>
-            <p class="wallet-instruction" id="walletInstruction">
-              Envía exactamente <strong id="walletAmountInline">$0 USD</strong> en USDT a la dirección de abajo usando la red <strong>TRON (TRC20)</strong>.
-            </p>
+            <div class="network-badge" id="walletNetworkBadge">Red TRX (TRC20)</div>
+            <p class="wallet-instruction" id="walletInstruction"></p>
           </div>
         </div>
 
@@ -1326,16 +1159,14 @@
         <button type="button" class="btn-primary" style="width: 100%;" onclick="confirmCryptoPayment()">
           Ya realicé el pago · Solicitar Entrega
         </button>
-        <p class="confirm-note" id="confirmFeedback">Verificación rápida en blockchain y entrega privada inmediata.</p>
+        <p class="confirm-note">Verificación rápida en blockchain y entrega privada inmediata.</p>
       </div>
     </div>
   </div>
 
   <script>
     // =========================================================
-    // CONFIGURACIÓN DE ENTREGA (Edita con tu Telegram sin @)
-    // Cuando el comprador pulsa "Ya realicé el pago", se envía
-    // automáticamente su pedido + cripto usada + TxID a tu chat.
+    // EDITA TU USUARIO DE TELEGRAM (sin @) PARA RECIBIR PEDIDOS
     // =========================================================
     const DELIVERY_TELEGRAM_USER = "TuUsuarioTelegram";
 
@@ -1351,81 +1182,83 @@
         name: "BTC",
         network: "Red Bitcoin (BTC)",
         address: "bc1qa0wdt8fv7qz68xyvz57wtweuprluzvzjqfzhr5",
-        warning: "Importante: Envía el equivalente exacto en <strong>Bitcoin (red nativa BTC)</strong> a esta dirección SegWit."
+        warning: "Importante: Envía el equivalente exacto en <strong>Bitcoin (red nativa BTC)</strong> a esta dirección."
       },
       BNB: {
         name: "BNB",
         network: "Red BNB (BEP20)",
         address: "0xff55F6C6d1C9FB1FCd6DA130D89D2Cb5111e4c11",
-        warning: "Importante: Envía el equivalente exacto en <strong>BNB por la red BNB Smart Chain (BEP20)</strong>."
+        warning: "Importante: Envía el equivalente exacto en <strong>BNB por la red BNB (BEP20)</strong>."
       }
     };
 
+    // 6 PACKS CONSISTENTES DEL CUERPO HOT (CON FOTOS ILUSTRATIVAS)
     const PACKS = [
       {
         id: 1,
         code: "Pack 01",
-        title: "Seda & Encaje Negro",
-        desc: "Lencería fina, transparencias sutiles y poses lentas frente al espejo resaltando cada curva.",
+        title: "Colección Privada #1",
+        desc: "Sesión completa de mi cuerpo rellenito y hot sin filtros. Galería en alta definición y videos exclusivos.",
         photos: "25 Fotos HD",
-        videos: "3 Videos",
-        image: ""
+        videos: "4 Videos",
+        image: "https://images.pexels.com/photos/16666171/pexels-photo-16666171/free-photo-of-overweight-woman-in-lingerie-lying-on-bed.jpeg?auto=compress&cs=tinysrgb&w=800"
       },
       {
         id: 2,
         code: "Pack 02",
-        title: "Después de Medianoche",
-        desc: "Iluminación cálida de habitación, piel al descubierto y tomas íntimas en primera persona.",
-        photos: "30 Fotos HD",
+        title: "Colección Privada #2",
+        desc: "Segunda entrega con contenido diferente de mi cuerpo al natural: fotos ardientes y videos explícitos.",
+        photos: "25 Fotos HD",
         videos: "4 Videos",
-        image: ""
+        image: "https://images.pexels.com/photos/11164993/pexels-photo-11164993.jpeg?auto=compress&cs=tinysrgb&w=800"
       },
       {
         id: 3,
         code: "Pack 03",
-        title: "Curvas al Natural",
-        desc: "Sin lencería ni distracciones. Ángulos cercanos celebrando una silueta blanca y voluptuosa.",
-        photos: "28 Fotos HD",
+        title: "Colección Privada #3",
+        desc: "Tercera sesión exclusiva grabada en privado. Fotos bien hot en HD y videos sin censura.",
+        photos: "25 Fotos HD",
         videos: "4 Videos",
-        image: ""
+        image: "https://images.pexels.com/photos/16166016/pexels-photo-16166016/free-photo-of-woman-lying-in-dark.jpeg?auto=compress&cs=tinysrgb&w=800"
       },
       {
         id: 4,
         code: "Pack 04",
-        title: "Vapor & Ducha Privada",
-        desc: "Piel húmeda, cristal empañado y grabaciones sensuales bajo el agua caliente.",
-        photos: "24 Fotos HD",
-        videos: "5 Videos",
-        image: ""
+        title: "Colección Privada #4",
+        desc: "Cuarta entrega de material inédito de mi cuerpo real y suave. Fotos en alta calidad y videos privados.",
+        photos: "25 Fotos HD",
+        videos: "4 Videos",
+        image: "https://images.pexels.com/photos/5318949/pexels-photo-5318949.jpeg?auto=compress&cs=tinysrgb&w=800"
       },
       {
         id: 5,
         code: "Pack 05",
-        title: "Fetiche en Tacones",
-        desc: "Medias altas, tacones de aguja y una actitud dominante grabada desde ángulos exclusivos.",
-        photos: "32 Fotos HD",
+        title: "Colección Privada #5",
+        desc: "Quinta sesión privada con nuevos ángulos de mi cuerpo hot, galería completa en HD y videos directos.",
+        photos: "25 Fotos HD",
         videos: "4 Videos",
-        image: ""
+        image: "https://images.pexels.com/photos/9662588/pexels-photo-9662588.jpeg?auto=compress&cs=tinysrgb&w=800"
       },
       {
         id: 6,
         code: "Pack 06",
-        title: "Sin Censura VIP",
-        desc: "Mi colección más atrevida y explícita. El contenido que no muestro en ningún otro lugar.",
-        photos: "35 Fotos HD",
-        videos: "6 Videos",
-        image: ""
+        title: "Colección Privada #6",
+        desc: "Sexta entrega exclusiva sin censura. Fotos en alta resolución y mis videos más hot.",
+        photos: "25 Fotos HD",
+        videos: "4 Videos",
+        image: "https://images.pexels.com/photos/12409972/pexels-photo-12409972.jpeg?auto=compress&cs=tinysrgb&w=800"
       }
     ];
 
+    // DESCUENTO PROGRESIVO OCULTO (SE REVELA AL IR MARCANDO PACKS)
     const PRICING = {
-      0: { total: 0,  regular: 0,   savings: 0,  msg: "Selecciona tu primer pack por $20" },
-      1: { total: 20, regular: 20,  savings: 0,  msg: "1 pack elegido · Suma otro por solo +$18 (Total $38)" },
-      2: { total: 38, regular: 40,  savings: 2,  msg: "2 packs elegidos · Suma el 3ro por solo +$16 (Total $54)" },
-      3: { total: 54, regular: 60,  savings: 6,  msg: "3 packs elegidos · Suma el 4to por solo +$14 (Total $68)" },
-      4: { total: 68, regular: 80,  savings: 12, msg: "4 packs elegidos · Suma el 5to por solo +$12 (Total $80)" },
-      5: { total: 80, regular: 100, savings: 20, msg: "5 packs elegidos · ¡Agrega el último por +$10 y ahorra $30!" },
-      6: { total: 90, regular: 120, savings: 30, msg: "✦ Colección Completa VIP desbloqueada ($30 de descuento)" }
+      0: { total: 0,  regular: 0,   savings: 0,  msg: "Toca los packs que quieras · $20 cada uno por separado" },
+      1: { total: 20, regular: 20,  savings: 0,  msg: "1 pack elegido · Si sumas otro pack, te sale más barato" },
+      2: { total: 38, regular: 40,  savings: 2,  msg: "2 packs elegidos · ¡Descuento aplicado! Sigue sumando y paga menos" },
+      3: { total: 54, regular: 60,  savings: 6,  msg: "3 packs elegidos · Ahorras $6 · Cada pack adicional baja aún más" },
+      4: { total: 68, regular: 80,  savings: 12, msg: "4 packs elegidos · Ahorras $12 · ¡Sigue sumando para mejor precio!" },
+      5: { total: 80, regular: 100, savings: 20, msg: "5 packs elegidos · Ahorras $20 · Suma el último por solo +$10" },
+      6: { total: 90, regular: 120, savings: 30, msg: "✦ Los 6 packs desbloqueados · Ahorro máximo de $30 aplicado" }
     };
 
     const selectedIds = new Set();
@@ -1439,13 +1272,6 @@
       const grid = document.getElementById("packsGrid");
       grid.innerHTML = PACKS.map(pack => {
         const isSelected = selectedIds.has(pack.id);
-        const mediaContent = pack.image
-          ? `<img src="${pack.image}" alt="${pack.title}">`
-          : `<div class="media-placeholder">
-               <div class="media-number">0${pack.id}</div>
-               <div class="media-hint">Preview Exclusivo Faceless</div>
-             </div>`;
-
         return `
           <article class="pack-card ${isSelected ? 'selected' : ''}" onclick="togglePack(${pack.id})">
             <div class="pack-media">
@@ -1453,7 +1279,7 @@
                 <span class="pack-index">${pack.code}</span>
                 <span class="select-indicator">✓</span>
               </div>
-              ${mediaContent}
+              <img src="${pack.image}" alt="${pack.title}" loading="lazy">
             </div>
             <div class="pack-body">
               <h3 class="pack-title">${pack.title}</h3>
@@ -1463,8 +1289,8 @@
                 <span>✦ ${pack.videos}</span>
               </div>
               <div class="pack-footer">
-                <div class="pack-price">$20 <small>c/u</small></div>
-                <div class="pack-btn-label">${isSelected ? 'Seleccionado ✓' : '+ Agregar'}</div>
+                <div class="pack-price">$20 <small>individual</small></div>
+                <div class="pack-btn-label">${isSelected ? 'Seleccionado ✓' : '+ Elegir'}</div>
               </div>
             </div>
           </article>
@@ -1480,13 +1306,6 @@
       }
       renderPacks();
       updatePricingUI();
-    }
-
-    function selectAllPacks() {
-      PACKS.forEach(p => selectedIds.add(p.id));
-      renderPacks();
-      updatePricingUI();
-      document.getElementById("packs").scrollIntoView({ behavior: "smooth" });
     }
 
     function updatePricingUI() {
@@ -1521,12 +1340,8 @@
         btn.disabled = true;
         btn.style.opacity = "0.4";
         btn.style.cursor = "not-allowed";
-        btn.textContent = "Comprar con Cripto";
+        btn.textContent = "Comprar Ahora";
       }
-
-      document.querySelectorAll(".tier-pill").forEach(el => {
-        el.classList.toggle("active", Number(el.dataset.tier) === count);
-      });
     }
 
     function openModal() {
@@ -1569,11 +1384,9 @@
       document.getElementById("walletAddressText").textContent = wallet.address;
       document.getElementById("walletWarning").innerHTML = wallet.warning;
 
-      // QR dinámico
       const qrUrl = `https://api.qrserver.com/v1/create-qr-code/?size=220x220&margin=4&data=${encodeURIComponent(wallet.address)}`;
       document.getElementById("walletQR").src = qrUrl;
 
-      // Reset botón copiar
       const copyBtn = document.getElementById("copyWalletBtn");
       copyBtn.classList.remove("copied");
       copyBtn.textContent = "Copiar Dirección";
